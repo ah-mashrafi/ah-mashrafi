@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0a10">
+<meta name="description" content="The official link hub of Ahsan Mashrafi — developer, builder, and internet person.">
+<title>Ahsan Mashrafi — Elsewhere on the internet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+<div class="page">
+  <aside class="side">
+    <div class="where"><span class="live"></span><span id="clock">Dhaka, Bangladesh</span></div>
+    <h1 id="name">Ahsan<br>Mashrafi</h1>
+    <p class="handle">@ah_mashrafi</p>
+    <p class="bio">I build things, break things, learn relentlessly, and occasionally disappear into a terminal. Here’s where to find me around the internet.</p>
+    <div class="actions">
+      <a class="btn main" href="https://ahmashrafi.com">Visit my website</a>
+      <a class="btn" href="mailto:ahmashrafi@proton.me">Email me</a>
+      <button class="btn" id="copy" type="button">Copy email</button>
+    </div>
+  </aside>
+
+  <main id="top">
+    <div class="tools">
+        <label class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="q" type="search" placeholder="Search platforms" autocomplete="off" aria-label="Search platforms">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+        <div class="total" id="total" aria-live="polite"></div>
+      </div>
+    <div id="dir"></div>
+    <div class="empty" id="empty"><b>Nothing matches that.</b><br>Try a platform name like “github” or a topic like “video”.</div>
+    <footer>
+  <span>© <span id="year"></span> <strong>Ahsan Mashrafi</strong></span>
+  <a href="#top">Back to top</a>
+  <span>Built with intent. Not noise.</span>
+</footer>
+  </main>
+</div>
+
+<noscript><p style="position:relative;text-align:center;color:#b8b2c9">Enable JavaScript to see the full list, or email <a href="mailto:ahmashrafi@proton.me">ahmashrafi@proton.me</a>.</p></noscript>
+
+<script src="script.js"></script>
+</body>
+</html>
