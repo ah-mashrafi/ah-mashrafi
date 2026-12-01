@@ -35,7 +35,7 @@ const DATA=[
  ["Video and streaming",[
   ["YouTube","@ah_mashrafi","https://www.youtube.com/@ah_mashrafi","#ff4040","YT","video"],
   ["Twitch","@ah_mashrafi","https://www.twitch.tv/ah_mashrafi","#a56bff","TW","live gaming"],
-  ["Kick","@ah_mashrafi","https://kick.com/ah-mashrafi","#53fc18","K","live gaming"]]]
+  ["Kick","@ah-mashrafi","https://kick.com/ah-mashrafi","#53fc18","K","live gaming"]]]
 ];
 const ARROW='<svg class="ar" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const dir=document.getElementById('dir'),chips=document.getElementById('chips'),total=document.getElementById('total'),empty=document.getElementById('empty'),q=document.getElementById('q');
