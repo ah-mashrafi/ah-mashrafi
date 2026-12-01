@@ -1,0 +1,50 @@
+:root {
+  --site-paper: #f7f6f2;
+  --site-surface: #fffefa;
+  --site-ink: #171b23;
+  --site-muted: #505568;
+  --site-accent: #293bd9;
+  --site-line: #dcdcd7;
+  --site-display: "Familjen Grotesk", "Avenir Next", system-ui, sans-serif;
+  --site-body: "Figtree", system-ui, sans-serif;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.site-skip {
+  position: fixed;
+  z-index: 10;
+  inset: .75rem auto auto .75rem;
+  padding: .75rem 1rem;
+  border-radius: .5rem;
+  background: var(--site-ink);
+  color: white;
+  font: 600 1rem var(--site-body);
+  transform: translateY(-150%);
+}
+
+.site-skip:focus {
+  transform: translateY(0);
+}
+
+.site-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (any-pointer: fine) {
+  :root {
+    cursor: url("../svg/crosshair.svg") 16 16, auto;
+  }
+
+  a[href], button:not(:disabled) {
+    cursor: url("../svg/crosshair.svg") 16 16, pointer;
+  }
+}
