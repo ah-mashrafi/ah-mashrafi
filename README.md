@@ -1,7 +1,7 @@
 <a href="https://ahmashrafi.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/readme/banner-dark.svg">
-    <img src=".github/readme/banner-light.svg" width="100%" alt="Ahsan Mashrafi — developer from Dhaka, Bangladesh. I build things, break things, and learn relentlessly.">
+    <img src="my-photo.png" width="100%" alt="Ahsan Mashrafi — developer from Dhaka, Bangladesh. I build things, break things, and learn relentlessly.">
   </picture>
 </a>
 
