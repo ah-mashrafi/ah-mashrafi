@@ -1,7 +1,7 @@
 <a href="https://ahmashrafi.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/readme/banner-dark.svg">
-    <img src="my-photo.png" width="100%" alt="Ahsan Mashrafi — developer from Dhaka, Bangladesh. I build things, break things, and learn relentlessly.">
+    <img src="my-photo.png" width="100%" alt="Ahsan Mashrafi, developer from Dhaka, Bangladesh">
   </picture>
 </a>
 
@@ -17,21 +17,21 @@
 
 ## ✦ &nbsp;Hey, I’m Ahsan.
 
-I’m a developer from **Dhaka, Bangladesh 🇧🇩**. I got hooked on making things work, and then on finding out why they sometimes *don’t*. That curiosity drives everything I do: I make software, take it apart to see how it works, and share the results in the open.
+I’m a developer from **Dhaka, Bangladesh 🇧🇩**. I got hooked on making things work, and then on finding out why they sometimes *don’t*. That curiosity drives everything I do: I build software, take it apart to see how it works, and share what I learn in the open.
 
 ```python
 class AhsanMashrafi:
-    based_in  = "Dhaka, Bangladesh"
-    speaks    = ["Python", "JavaScript", "HTML", "CSS"]
-    tools     = ["Git", "Docker", "Linux terminal"]
-    explores  = ["Hugging Face", "Kaggle"]
-    sharpens  = ["LeetCode", "Codeforces", "Codewars"]
+    based_in = "Dhaka, Bangladesh"
+    speaks   = ["Python", "JavaScript", "HTML", "CSS"]
+    tools    = ["Git", "Docker", "Linux terminal"]
+    explores = ["Hugging Face", "Kaggle"]
+    sharpens = ["LeetCode", "Codeforces", "Codewars"]
 
     def loop(self):
         while True:
-            self.build()   # start small, ship something real
-            self.breaks()  # push it until it fails
-            self.learn()   # turn it into a better next version
+            self.build()     # start small, ship something real
+            self.break_it()  # push it until it fails
+            self.learn()     # turn it into a better next version
 ```
 
 <br>
@@ -66,14 +66,16 @@ class AhsanMashrafi:
   </picture>
 </p>
 
-**AI & data** &nbsp;
+**Explore** &nbsp;
 <a href="https://huggingface.co/ah-mashrafi"><img src="https://img.shields.io/badge/Hugging_Face-ffd21e?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
 <a href="https://www.kaggle.com/ahmashrafi99"><img src="https://img.shields.io/badge/Kaggle-20beff?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
 
-**Practice** &nbsp;
+**Sharpen** &nbsp;
 <a href="https://leetcode.com/u/ah_mashrafi/"><img src="https://img.shields.io/badge/LeetCode-ffa116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 <a href="https://codeforces.com/profile/ah-mashrafi"><img src="https://img.shields.io/badge/Codeforces-1f8acb?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"></a>
 <a href="https://www.codewars.com/users/ah-mashrafi"><img src="https://img.shields.io/badge/Codewars-b1361e?style=flat-square&logo=codewars&logoColor=white" alt="Codewars"></a>
+
+**Community** &nbsp;
 <a href="https://stackoverflow.com/users/33088871/ahsan-mashrafi"><img src="https://img.shields.io/badge/Stack_Overflow-f58025?style=flat-square&logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
 
 <br>
